@@ -1,14 +1,3 @@
-<img align='right' src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGJlNzk2YzQyY2I3MTZkYTg2ZjZkNTc0ZDE1MGJkN2UxNDY2MjNhYyZjdD1z/ZcufRAqudIYpZXkoPG/giphy.gif" width="125" height="125">
-
-<!--- <h1 align="center">Hi 👋, I'm Lucas </h1>--->
-
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Righteouse&size=55&duration=4000&color=A91B3D&center=true&vCenter=true&width=500&height=70&lines=Hi+There!+👋;+I'm+Lucas!;" />
-</h1>
-
-
- <!--- <h3 align="center">I'm currently a Systems Information Engineering Student at <a href="https://www.frba.utn.edu.ar/" target="_blank" > Unversidad Tecnológica Nacional </a> ⵥ and also studying topics related with Data Analysis  <img src="https://cdn-icons-png.flaticon.com/512/2782/2782163.png" alt="angular" width="25" height="25"/> </a> </h3> -->
-
 ## About me:
 
 - 👨‍💻 Systems Information Engineer graduated at <a href="https://www.frba.utn.edu.ar/" target="_blank"> Unversidad Tecnológica Nacional</a> ⵥ </a>

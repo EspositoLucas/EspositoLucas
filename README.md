@@ -15,8 +15,6 @@
 
 - 🏢 Currently working at <a href="https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/jobs?locationCountry=e42ad5eac46d4cc9b367ceaef42577c5" target="_blank"> BBVA Argentina </a>  </a> 
 
-- 💼 Personal Website: https://espositolucas.github.io/Portfolio-Website/
-
 ## 📫 Connect with me:
 
 <a href="https://github.com/EspositoLucas"><img src="https://img.shields.io/badge/-EspositoLucas-black?style=flat&labelColor=black&logo=github&logoColor=white"/></a>

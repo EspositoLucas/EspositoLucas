@@ -17,8 +17,6 @@
 
 - 💼 Personal Website: https://espositolucas.github.io/Portfolio-Website/
 
-- 🔗 Social Media: https://linktr.ee/espositolucas
-
 ## 📫 Connect with me:
 
 <a href="https://github.com/EspositoLucas"><img src="https://img.shields.io/badge/-EspositoLucas-black?style=flat&labelColor=black&logo=github&logoColor=white"/></a>

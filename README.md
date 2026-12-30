@@ -4,12 +4,6 @@
 
 - 🏢 Currently working at <a href="https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/jobs?locationCountry=e42ad5eac46d4cc9b367ceaef42577c5" target="_blank"> BBVA Argentina </a>  </a> 
 
-## 📫 Connect with me:
-
-  <a href="https://www.linkedin.com/in/lucas-esposito-tejerina/"><img src="https://img.shields.io/badge/-Lucas%20Espósito Tejerina%20-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=espositolucas2002@gmail.com"><img src="https://img.shields.io/badge/-espositolucas2002@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-  </p>
-
 ## ⚙ My Tech Stack
 
 - ⭐ = Current

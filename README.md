@@ -14,7 +14,7 @@
 ## ⚙ My Tech Stack
 
 - ⭐ = Current
-- 🎯 = 2026 Goal
+- 🎯 = 2027 Goal
 
 
 <table border = 5 >

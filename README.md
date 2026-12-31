@@ -1,154 +1,17 @@
 ## 🪪 About me:
 
-- 👨‍💻 Systems Information Engineer graduated at <a href="https://www.frba.utn.edu.ar/" target="_blank"> Unversidad Tecnológica Nacional</a> ⵥ </a>
+🧑‍💻 Information systems engineer specializing in data analysis and experience in business-oriented analytical environments.
 
-- 🏢 Currently working at <a href="https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/jobs?locationCountry=e42ad5eac46d4cc9b367ceaef42577c5" target="_blank"> BBVA Argentina </a>  </a> 
+🛠️ I perform data extraction, processing and analysis tasks to generate reports, indicators, and dashboards that support decision-making
 
-## ⚙ Tech Stack
+📈 I have experience in databases, report automation, and KPI visualization, collaborating with different teams to transform complex information into actionable insights
 
-- ⭐ = Current
-- 🎯 = 2027 Goal
+🎯 What drives me:
+- Turning complex data into clear, actionable insights.
+- Continuous learning and staying ahead of technology trends.
+- Problem-solving through data-driven approaches.
+- Building scalable solutions for real-world challenges.
 
-
-<table border = 5 >
-  <tr>
-    <td>
-  
-### Data Analysis / BI
-
-| Language   | Rating |
-| ---------- | ---------|
-| Excel     | ⭐⭐⭐⭐🎯|
-| SQL       | ⭐⭐⭐⭐🎯|
-| Python    | ⭐⭐⭐🎯|
-| Power BI  | ⭐⭐⭐🎯|
-| Tableau   | ⭐⭐🎯|
-| Strategy  | ⭐⭐⭐🎯|
-| Quick |🎯🎯🎯|
-
-</td>
-
- <td>
-  
-### Database Management
-
-| SW       |  Rating   |   
-| -----------| ---------- | 
-| SQL Server | ⭐⭐⭐🎯| 
-| MySQL     | ⭐⭐⭐🎯 |    
-| PostgreSQL |⭐⭐⭐🎯 |
-| Teradata |⭐⭐⭐🎯🎯 |
-
-</td>
-
- <td>
-  
-### Cloud Computing
-
-| Platform   |  Rating   |   
-| -----------| ---------- | 
-| AWS |⭐🎯🎯| 
-| GCP    |🎯🎯 |    
-| Azure | 🎯|
-
-</td>
-
- <td>
-  
-### Dev Ops
-
-| Technology |  Rating   |   
-| -----------| ---------- | 
-| Git |⭐⭐⭐🎯| 
-| Docker |⭐⭐🎯 |
-| Linux |⭐🎯 |  
-| HTTP |⭐🎯|
-| SSH/FTTP|🎯|
-
-</td>
-
- <td>
-  
-### Distributed Computing
-
-| Framework   |  Rating   |   
-| -----------| ---------- | 
-| MapReduce |🎯🎯| 
-| Hadoop    |🎯 |    
-| HDFS | 🎯|
-
-</td>
-
- <td>
-  
-### Data Processing
-
-| Engine   |  Rating   |   
-| -----------| ---------- | 
-| Spark |🎯🎯| 
-| Kafka |🎯🎯 |    
-| Flink |🎯|
-| AWS Kinesis | 🎯|
-
-</td>
-
- <td>
-  
-### Data Pipelining
-
-| Workflow   |  Rating   |   
-| -----------| ---------- | 
-| Apache Airflow|⭐🎯| 
-| Apache NiFi |🎯🎯 |    
-| Astronomous |🎯|
-
-</td>
-
- <td>
-  
-### Storage
-
-| Service   |  Rating   |   
-| -----------| ---------- | 
-| AWS S3|⭐🎯🎯| 
-| GCS |🎯🎯 |    
-
-</td>
-
- <td>
-  
-### SW/AI Cloud Applications 
-
-| Service   |  Rating   |   
-| -----------| ---------- | 
-| AWS Bedrock |🎯🎯| 
-| AWS SDK |🎯🎯 |    
-
-</td>
-
- <td>
-  
-### Data Warehouse
-
-| SW |  Rating   |   
-| -----------| ---------- | 
-| Apache Hive |🎯🎯| 
-| Snowflake|🎯🎯 |    
-| Amazon Redshift |🎯|
-| Google Big Query | 🎯|
-
-</td>
-
-</tr>
-</table>
-
-<!--
-
-<p align="center">
-  <img width="46%" src="https://github-readme-stats.vercel.app/api?username=EspositoLucas&show_icons=true&bg_color=0d1117&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img width="34%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EspositoLucas&layout=compact&langs_count=8&theme=github_dark"/>
-  <img width="50%" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=EspositoLucas&count_private=true&theme=git-dark&border_radius=10" alt="streak stats"/>  
-  </p>
--->
+📫 Open to opportunities and collaborations
 
 
